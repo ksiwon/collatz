@@ -1,0 +1,13 @@
+name = "collatz"
+defaultTargets = ["Collatz"]
+
+# M2c onward uses Mathlib (padicValNat, Real.logb, nlinarith, …) for the
+# dynamics + real-analysis connection. M0–M2b remain core-only and unaffected.
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.15.0"
+
+[[lean_lib]]
+name = "Collatz"

@@ -1,0 +1,18 @@
+/.lake/
+/build/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]
+.venv/
+*.npy
+*.log
+*.zip
+
+# Local working notes and draft manuscript
+/HANDOFF.md
+/collatz_formalization.*
+/CHECKPOINT*.md
+.claude/
+.env
+.env.*
